@@ -26,7 +26,12 @@ SECRET_KEY = 'django-insecure-z2@yniu94*@^q$v8^#o3*lta6ao0=$4%r6du=c#@lfyq_0+$17
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "127.0.0.1",
+    "localhost",
+    "minimal-todo-backend-5830.onrender.com",
+]
+CORS_ALLOW_ALL_ORIGINS = True
 
 
 # Application definition
