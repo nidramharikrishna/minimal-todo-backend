@@ -27,9 +27,10 @@ SECRET_KEY = 'django-insecure-z2@yniu94*@^q$v8^#o3*lta6ao0=$4%r6du=c#@lfyq_0+$17
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    "127.0.0.1",
     "localhost",
+    "127.0.0.1",
     "minimal-todo-backend-5830.onrender.com",
+    ".onrender.com",
 ]
 CORS_ALLOW_ALL_ORIGINS = True
 
