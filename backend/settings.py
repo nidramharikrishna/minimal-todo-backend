@@ -32,8 +32,9 @@ ALLOWED_HOSTS = [
     "minimal-todo-backend-5830.onrender.com",
     ".onrender.com",
 ]
-CORS_ALLOW_ALL_ORIGINS = True
-
+CORS_ALLOWED_ORIGINS = [
+    "https://minimal-todo-frontend-13fl.vercel.app",
+]
 
 # Application definition
 
